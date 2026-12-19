@@ -1,15 +1,14 @@
 $kind: http-request
 url: http://127.0.0.1:8000/students
 method: POST
+headers:
+  Content-Type: application/json
 body:
   type: json
-  content: "{ \r
-
-    \    \"id\": 103,\r
-
-    \    \"name\": \"Denis\",\r
-
-    \    \"course\": \"Agentic AI\"\r
-
-    }"
+  content: |-
+    {
+      "id": 102,
+      "name": "Denis",
+      "course": "Agentic AI"
+    }
 order: 3000

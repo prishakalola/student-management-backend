@@ -1,15 +1,14 @@
 $kind: http-request
-url: http://127.0.0.1:8000/students/103
+url: http://127.0.0.1:8000/students/102
 method: PUT
+headers:
+  Content-Type: application/json
 body:
   type: json
-  content: "{\r
-
-    \    \"id\": 104,\r
-
-    \    \"name\": \"Mark\",\r
-
-    \    \"course\": \"Java\"\r
-
-    }"
+  content: |-
+    {
+      "id": 104,
+      "name": "Elon Mask",
+      "course": "Rust"
+    }
 order: 4000

@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://127.0.0.1:8000/students/104
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Elon Musk"
+    }
+order: 5000
